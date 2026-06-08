@@ -1,4 +1,5 @@
 target/
+dependency-reduced-pom.xml
 *.class
 *.jar
 *.war
@@ -6,6 +7,7 @@ target/
 *.iml
 .idea/
 .vscode/
+.claude/
 *.DS_Store
 *.log
 ~$*
