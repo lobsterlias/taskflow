@@ -2,10 +2,6 @@
 
 A modern desktop task management application built with **Java Swing** and a clean **MVC architecture**. Features a dark UI powered by FlatLaf, JSON-based data persistence, real-time search, and priority-based task organization.
 
-![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
-![Maven](https://img.shields.io/badge/Maven-3.9-blue?logo=apachemaven)
-![FlatLaf](https://img.shields.io/badge/FlatLaf-3.4-blueviolet)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 ## Features
 
